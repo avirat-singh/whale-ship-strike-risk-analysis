@@ -1,0 +1,46 @@
+year,trigger_date,type,detection_type,general_location,lat_north,lat_south,lon_east,lon_west,effective_start,effective_end,source
+2019,2019-05-15,New,Visual,S of Nantucket MA,40.7333,40.0667,-70.0167,-70.85,2019-05-16,2019-05-30,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2456864
+2019,2019-05-16,New,Visual,SE of Nantucket MA,40.8,40.0833,-68.4,-69.3333,2019-05-16,2019-05-31,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2456864
+2019,2019-12-12,New,Visual,S of Nantucket MA,41.1667,40.4667,-69.7,-70.7167,2019-12-13,2019-12-26,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2714e3e
+2021,2021-02-26,Extension,Unspecified,S of Nantucket MA,41.3833,40.6667,-69.65,-70.5833,2021-02-26,2021-04-24,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2cc771e
+2021,2021-03-30,Extension,Unspecified,S of Nantucket MA (#2),41.0167,40.3167,-69.8333,-70.7667,2021-03-30,2021-04-24,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2cc771e
+2021,2021-04-09,New,Visual,SE of Chatham MA,41.9333,41.25,-69.3833,-70.2667,2021-04-09,2021-04-24,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2cc771e
+2021,2021-07-02,New,Acoustic,SW of Martha's Vineyard MA,41.3833,40.7333,-70.3833,-71.2667,2021-07-02,2021-07-18,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2e6fbed
+2021,2021-08-01,New,Visual,SE of Nantucket Island MA,41.0167,40.35,-69.0,-69.8667,2021-08-01,2021-08-16,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/2eb0d28
+2022,2022-01-13,New,Visual,S of Nantucket Island MA,41.117,40.433,-69.533,-70.567,2022-01-13,2022-01-28,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-01-24,New,Visual,SE of Nantucket Island MA,41.233,40.450,-68.967,-70.000,2022-01-24,2022-02-08,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-02-03,New,Acoustic,W of Martha's Vineyard MA,41.633,40.967,-70.533,-71.433,2022-02-03,2022-02-18,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-01,New,Visual,S of Nantucket MA,41.283,40.600,-69.583,-70.483,2022-03-01,2022-03-16,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-03,New,Acoustic,S of Martha's Vineyard MA,41.317,40.650,-70.083,-70.967,2022-03-03,2022-03-18,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-04,New,Visual,S of Martha's Vineyard #2 MA,41.417,40.683,-70.167,-71.167,2022-03-04,2022-03-19,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-05,Extension,Acoustic,E of Boston MA,42.767,42.100,-70.183,-71.083,2022-03-05,2022-03-20,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-07,New,Visual,E of Boston #2 MA,42.617,41.967,-70.133,-71.033,2022-03-07,2022-03-22,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-16,New,Visual,E of Virginia Beach VA,37.300,36.633,-74.617,-75.433,2022-03-16,2022-03-31,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-18,Extension,Visual,E of Boston #2 MA,42.617,41.967,-70.133,-71.033,2022-03-18,2022-04-02,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-23,New,Visual,SW of Martha's Vineyard MA,41.617,40.933,-70.333,-71.233,2022-03-23,2022-04-07,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-24,New,Visual,SW of Nantucket Island MA,41.417,40.817,-69.833,-70.633,2022-03-24,2022-04-08,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-26,Extension,Acoustic,E of Boston MA,42.767,42.100,-70.183,-71.083,2022-03-26,2022-04-10,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-03-29,New,Acoustic,E of Chatham MA,42.017,41.333,-69.233,-70.133,2022-03-29,2022-04-13,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-04,Extension,Acoustic,E of Boston MA,42.767,42.100,-70.183,-71.083,2022-04-04,2022-04-19,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-05,Extension,Visual,SW of Nantucket Island MA,41.417,40.817,-69.833,-70.633,2022-04-05,2022-04-20,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-12,New,Visual,S of Portsmouth NH,43.033,42.367,-70.183,-71.083,2022-04-12,2022-04-27,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-18,New,Visual,E of Boston #1 MA,42.550,41.917,-70.133,-71.033,2022-04-18,2022-05-03,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-18,New,Visual,E of Boston #2 MA,42.667,42.033,-70.300,-71.283,2022-04-18,2022-05-03,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-23,New,Visual,SE of Nantucket MA,40.950,40.333,-69.250,-70.067,2022-04-23,2022-05-08,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-27,Extension,Visual,E of Boston #1 MA,42.550,41.917,-70.133,-71.033,2022-04-27,2022-05-12,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-27,Extension,Visual,E of Boston #2 MA,42.667,42.033,-70.300,-71.283,2022-04-27,2022-05-12,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-04-27,Extension,Visual,S of Portsmouth NH,43.033,42.367,-70.183,-71.083,2022-04-27,2022-05-12,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-05-06,Extension,Mixed,E of Portsmouth NH and Boston MA,43.033,42.367,-70.183,-71.083,2022-05-06,2022-05-21,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-05-06,Extension,Acoustic,E Boston MA,42.800,42.133,-70.217,-71.117,2022-05-06,2022-05-21,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-08-30,New,Visual,SE of Nantucket MA,41.367,40.600,-69.250,-70.217,2022-08-30,2022-09-14,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-09-10,Extension,Visual,SE of Nantucket MA,41.367,40.600,-69.250,-70.217,2022-09-10,2022-09-25,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-09-21,Extension,Visual,SE of Nantucket MA,41.367,40.600,-69.250,-70.217,2022-09-21,2022-10-06,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-10-10,New,Visual,SE of Nantucket MA,41.283,40.683,-69.483,-70.333,2022-10-10,2022-10-25,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-11-21,New,Acoustic,SW of Nantucket MA,41.417,40.750,-69.867,-70.750,2022-11-21,2022-12-06,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-11-22,New,Visual,S of Nantucket MA,41.267,40.600,-69.517,-70.383,2022-11-22,2022-12-07,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-12-14,New,Acoustic,S of Martha's Vineyard MA,41.333,40.667,-70.167,-71.033,2022-12-14,2022-12-29,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-12-21,New,Visual,Cape Cod Bay MA,42.150,41.517,-69.933,-70.783,2022-12-21,2023-01-05,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2022,2022-12-29,New,Visual,S of Nantucket MA,41.067,40.400,-69.733,-70.600,2022-12-29,2023-01-13,NOAA 2022 DMAs and Right Whale Slow Zones annual PDF (fisheries.noaa.gov)
+2023,2023-12-08,New,Visual,SE of Nantucket MA,40.9667,40.3167,-69.1333,-69.9833,2023-12-08,2023-12-23,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/37f5bad
+2024,2024-03-13,New,Unspecified,SW of Nantucket MA,41.2167,40.55,-69.8833,-70.8333,2024-03-13,2024-03-28,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/39160e8
+2024,2024-03-18,New,Visual,E of Nantucket MA,41.65,40.9167,-69.0333,-70.05,2024-03-18,2024-04-02,https://content.govdelivery.com/accounts/USNOAAFISHERIES/bulletins/39160e8
